@@ -1,0 +1,5 @@
+.env
+agents/__pycache__/
+tasks/__pycache__/
+final_report.md
+venv/
